@@ -1,0 +1,7 @@
+# Docker / Git / Linux / CI-CD at a glance
+**Docker**: container shares host kernel (namespaces + cgroups) vs VM full OS. Image (immutable layers) -> container (writable layer). Dockerfile: FROM, WORKDIR, COPY (manifests first for cache), RUN, ENV, EXPOSE, CMD/ENTRYPOINT. Multi-stage builds, non-root user, `.dockerignore`, pin versions. Volumes for persistence; user-defined network -> service-name DNS; `-p host:container`. Compose: multi-container local dev. Commands: build, run -d -p -e -v, ps, logs -f, exec -it, stop, rm, compose up/down.
+**Kubernetes**: Pod < ReplicaSet < Deployment; Service (stable IP/LB), Ingress, ConfigMap/Secret, HPA, probes (liveness/readiness), rolling update.
+**Linux**: `ls -la, cd, cp, mv, rm -rf, find, grep -rn, sed, awk, sort | uniq -c, tail -f, ps aux, top, kill -15/-9, ss -tulpn, lsof -i, df -h, du -sh, free -m, chmod 755, chown, crontab, systemctl, journalctl`. Permissions rwx = 4/2/1.
+**Git**: working dir -> staging -> repo -> remote. fetch vs pull. merge (history) vs rebase (linear; not on shared branches). reset (move pointer) vs revert (new undo commit) vs restore. stash, cherry-pick, reflog (recover), bisect, `rebase -i` squash. Conflict markers.
+**CI/CD**: CI = build + test every push; CD = deliver/deploy. Strategies: rolling, blue-green, canary, feature flags. IaC (Terraform). 12-factor. Secrets never in repo/image.
+**Cloud**: EC2/Lambda/ECS, S3, RDS/DynamoDB, VPC, ALB, CloudFront, IAM least privilege, SQS/SNS, multi-AZ.
