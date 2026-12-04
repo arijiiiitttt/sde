@@ -1,8 +1,3 @@
-# SDE-PREPARE: Complete Interview Prep Pack (SDE-1 / Full Stack Developer)
-
-Everything a fresher / 0-3 yr developer needs, in one place: **concepts -> interview Q&A -> exercises -> overnight revision**, with a PDF for every subject.
-
-## Folder map (study in this order)
 | # | Folder | What's inside |
 |---|---|---|
 | 00 | `00_START_HERE` | Study plans (8-week, 4-week, 1-night), curated free resources |
@@ -54,7 +49,3 @@ Each subject folder contains:
 4. Last 24 hours: only `99_OVERNIGHT_REVISION`.
 5. Open `.md` files in VS Code / GitHub / Obsidian, or read the PDFs on any device.
 
-## Honest scope note
-This pack covers the core syllabus asked in SDE-1 and full stack interviews. It is a curated, structured guide, not a copy of the whole internet. Exercises point to the standard practice sites (LeetCode, NeetCode, PG Exercises, etc.) listed in `00_START_HERE/resources.md`. Verify product-specific details against official docs, and pair reading with daily coding practice - that is what actually gets offers.
-
-Good luck!
